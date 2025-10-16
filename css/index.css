@@ -26,3 +26,18 @@ body {
   font-size: 24px;
   color: #E02B20;
 }
+.section2{
+  height: 43px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+marquee{
+  width: 85%;
+  font-size: 16px;
+  font-weight: 600;
+  color: #E02B20;
+}
+#email{
+  color: black;
+}
